@@ -1,0 +1,20 @@
+[project]
+name = "project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "minsearch>=0.0.7",
+    "openai>=2.11.0",
+    "python-dotenv>=1.2.1",
+    "python-frontmatter>=1.1.0",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.2.0",
+    "tqdm>=4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]
